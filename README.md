@@ -5,7 +5,7 @@ Story Telling y proceso del desaroollo de uno de mis primeros trabajos como free
 
 
 Introducción
-Título: Boletín Digital - [Nombre del Proyecto]
+Título: Boletín Digital - Boletin UVG & ITEC
 
 Este proyecto nace de la idea de [tu pasión por crear soluciones] para mejorar la comunicación de [público objetivo]. Como estudiante de diseño e informática, busqué un equilibrio entre estética visual y legibilidad digital.
 
