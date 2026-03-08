@@ -1,7 +1,8 @@
 # Desarrollo-Boletin-Digital
 
 Story Telling y proceso del desaroollo de uno de mis primeros trabajos como freelancer y dentro de mi universidad.
-<img width="1920" height="1080" alt="Boletin UVG   ITEC" src="https://github.com/user-attachments/assets/bcf34eca-b665-49c9-a405-1df57bdfc714" />
+<img width="1513" height="807" alt="image" src="https://github.com/user-attachments/assets/a5e7d71d-f90b-4a41-a3ca-5f298519206a" />
+
 
 Introducción
 Título: Boletín Digital - [Nombre del Proyecto]
